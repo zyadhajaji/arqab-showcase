@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-scene="hero">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arqab: ask your own work anything</title>
+<meta name="description" content="Arqab turns the chats, notes and projects on your computer into one living brain. You ask it, and your agents get to work. Watch the 40-second film.">
+<meta name="theme-color" content="#0d0c0e">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Arqab: ask your own work anything">
+<meta property="og:description" content="Your chats, notes and projects as one living brain. You ask it, and your agents get to work.">
+<meta property="og:image" content="https://zyadhajaji.github.io/arqab-showcase/film/poster.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/brain.webp" as="image" fetchpriority="high" media="(min-width: 761px)">
+<link rel="preload" href="media/brain-small.webp" as="image" fetchpriority="high" media="(max-width: 760px)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+(function(d){d.dataset.js="";var m=matchMedia("(prefers-reduced-motion: reduce)"),own=function(v){try{if(v)localStorage.setItem("motion",v);return localStorage.getItem("motion")}catch(e){return v}},set=function(){d.dataset.motion=own()||(m.matches?"off":"on");document.dispatchEvent(new CustomEvent("arqab:motion"))};m.addEventListener("change",set);set();window.motion=function(){d.dataset.motion=own(d.dataset.motion==="on"?"off":"on");document.dispatchEvent(new CustomEvent("arqab:motion"))}})(document.documentElement);
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <a class="plate" href="#main" aria-label="Arqab, to the top">Arqab</a>
+  <nav aria-label="Page">
+    <button class="move" type="button" data-move>Turn motion on</button>
+    <a class="wide" href="#ask">Try the demo</a>
+    <a class="wide" href="#leaves">What leaves your computer</a>
+    <a class="btn small" href="../film/arqab-film-1920x1080.mp4" data-film>Watch the film</a>
+  </nav>
+</header>
+<div class="stage" aria-hidden="true"><div class="stage-in"><picture><source media="(max-width: 760px)" srcset="media/brain-small.webp"><img class="still" src="media/brain.webp" width="1300" height="1000" alt="" fetchpriority="high"></picture><div class="live"></div></div></div>
+<main id="main" tabindex="-1">
+  <section class="hero" data-chapter="hero" aria-labelledby="h-hero">
+    <h1 id="h-hero">Ask your own work anything.</h1>
+    <p class="lede">Arqab turns the chats, notes and projects on your computer into one living brain. You ask it, and your agents get to work.</p>
+    <p class="cta"><a class="btn" href="../film/arqab-film-1920x1080.mp4" data-film>Watch the film</a><a class="quiet" href="#ask">Try the demo</a></p>
+    <p class="demo-note">Shown, not released. There is nothing to install.</p>
+  </section>
+  <section class="feed" data-chapter="feed" aria-labelledby="h-feed">
+    <div class="pinned">
+      <ul class="clips" aria-label="A few things the demo studio has on its computer">
+        <li class="clip v" data-to="crumbledesk" data-from="29 -15 90 -5"><b>Why do trials end without a word?</b><small>Chat, 6 days ago</small></li>
+        <li class="clip t" data-to="tandemoose" data-from="-3 -30 -60 5"><b>Two people, one bike. Which frame do they rent?</b><small>Chat, 4 days ago</small></li>
+        <li class="clip v" data-to="crumbledesk" data-from="30 4 140 4"><b>A bakery that prints a label stays</b><small>Lesson, 5 days ago</small></li>
+        <li class="clip t" data-to="ploverbell" data-from="13 -32 20 -3"><b>The guides are in the marsh with no reception</b><small>Chat, 9 days ago</small></li>
+        <li class="clip v" data-to="gribbleplum" data-from="-21 -17 60 -6"><b>By the month or by the season?</b><small>Open question, 12 days ago</small></li>
+        <li class="clip t" data-to="tandemoose" data-from="31 20 40 6"><b>Odalie picks up the phone before ten</b><small>Fact, 11 days ago</small></li>
+        <li class="clip p" data-to="studio-site" data-from="-3 34 110 -4"><b>Nothing ships on a Friday</b><small>Lesson, 31 days ago</small></li>
+        <li class="clip o" data-to="whisper-shelf" data-from="15 27 220 8"><b>Whisper shelf was right 7 times out of 10</b><small>Project, parked</small></li>
+      </ul>
+      <div class="words">
+        <h2 id="h-feed">You already told it everything.</h2>
+        <p>Your chats, your notes, your projects. Each part of your work gets its own place in the brain, and its own colour.</p>
+      </div>
+    </div>
+  </section>
+  <section class="ask" id="ask" data-chapter="ask" aria-labelledby="h-ask">
+    <div class="words">
+      <h2 id="h-ask">Go on, ask it.</h2>
+      <p class="demo-note">This is a demo: an invented studio called Quibblewick, which sells an ordering app to bakeries. The answers come from a script. The real one answers from your own work.</p>
+      <form class="line" autocomplete="off">
+        <label class="sr" for="q">Ask the demo studio</label>
+        <input id="q" name="q" type="text" placeholder="Why do trials end?" enterkeyhint="send" maxlength="200">
+        <button class="btn" type="submit">Ask</button>
+      </form>
+      <ul class="tries" aria-label="Questions to try">
+        <li><button type="button">What should I do first today?</button></li>
+        <li><button type="button">Why do trials end?</button></li>
+        <li><button type="button">How far are we from the goal?</button></li>
+        <li><button type="button">Put two agents on the trial mails</button></li>
+      </ul>
+      <div class="talk">
+        <p class="heard" hidden></p>
+        <div class="answer" aria-live="polite"></div>
+        <ul class="src" aria-label="Where the answer comes from"></ul>
+        <div class="card" hidden></div>
+      </div>
+      <noscript><p class="demo-note">The demo needs JavaScript. The rest of this page does not.</p></noscript>
+    </div>
+  </section>
+  <section class="agents" id="agents" data-chapter="agents" aria-labelledby="h-agents">
+    <div class="words">
+      <h2 id="h-agents">Say yes, and agents start.</h2>
+      <p>The first four already had your yes. Nothing new starts without it. Each cell is one agent at work. Press one to see its steps.</p>
+    </div>
+    <div class="wall" role="group" aria-label="The demo studio’s agents"></div>
+  </section>
+  <section class="screens" data-chapter="screens" aria-labelledby="h-screens">
+    <h2 id="h-screens">Not just what to do. The words to do it with.</h2>
+    <div class="shots">
+      <figure class="film f1"><div class="frame"><picture><source media="(max-width: 760px)" srcset="media/app/help-phone.webp"><img src="media/app/help-desktop.webp" width="880" height="550" loading="lazy" decoding="async" alt="One job, opened: how long it takes, the steps, and the text to send with a Copy button."></picture></div><figcaption><b>Help me do it.</b> Every job in the plan opens with its steps and the text to send. Copy it, press Done, and the next one comes.</figcaption></figure>
+      <figure class="film f2"><div class="frame"><picture><source media="(max-width: 760px)" srcset="media/app/home-phone.webp"><img src="media/app/home-desktop.webp" width="760" height="475" loading="lazy" decoding="async" alt="The home screen: the next step on top, the brain under it."></picture></div><figcaption><b>Home</b> opens with the one thing to do next.</figcaption></figure>
+      <figure class="film f3"><div class="frame"><picture><source media="(max-width: 760px)" srcset="media/app/agents-phone.webp"><img src="media/app/agents-desktop.webp" width="740" height="462" loading="lazy" decoding="async" alt="The agents screen: one agent asks a question and waits for the answer."></picture></div><figcaption><b>Agents</b> ask when they need you, and you answer right there.</figcaption></figure>
+      <figure class="film f4"><div class="frame"><picture><source media="(max-width: 760px)" srcset="media/app/brain-phone.webp"><img src="media/app/brain-desktop.webp" width="1040" height="650" loading="lazy" decoding="async" alt="The brain screen: areas of work named around the brain."></picture></div><figcaption><b>Brain</b> gives every project its place.</figcaption></figure>
+      <figure class="film f5"><div class="frame"><picture><source media="(max-width: 760px)" srcset="media/app/money-phone.webp"><img src="media/app/money-desktop.webp" width="520" height="325" loading="lazy" decoding="async" alt="The money screen: the way from today to the goal."></picture></div><figcaption><b>Money</b> shows how far the goal still is.</figcaption></figure>
+    </div>
+    <p class="demo-note">The real app, filled with an invented studio.</p>
+  </section>
+  <section class="leaves" id="leaves" data-chapter="day" aria-labelledby="h-leaves">
+    <h2 id="h-leaves">Here is what stays, and what leaves.</h2>
+    <div class="edge">
+      <div class="stays">
+        <h3>Stays on your computer</h3>
+        <ul>
+          <li><b>Your chats, notes and projects.</b> Arqab reads them where they are.</li>
+          <li><b>What you tell it.</b> Kept in a folder of yours, readable without Arqab.</li>
+          <li><b>Its voice.</b> It speaks with one installed on your computer, unless you pick an online one.</li>
+          <li><b>The simple answers.</b> “What’s next”, “who is working” and “remember this” use no AI at all.</li>
+        </ul>
+        <p>There is no Arqab account and no tracking, in the app or on this page.</p>
+      </div>
+      <div class="goes">
+        <h3>Goes to the AI you chose</h3>
+        <ul>
+          <li><b>When you ask:</b> your question, and the parts of your work that match it.</li>
+          <li><b>When an agent works:</b> what it reads in that project.</li>
+        </ul>
+        <h3>Goes to your browser’s maker</h3>
+        <ul><li><b>When you speak,</b> only if your browser can’t turn speech into text by itself, and only after you agree.</li></ul>
+      </div>
+    </div>
+    <p class="fine">Keys and passwords it recognises are hidden before anything is sent. It can’t recognise all of them.</p>
+  </section>
+  <section class="follow" id="follow" data-chapter="follow" aria-labelledby="h-follow">
+    <div class="words">
+      <h2 id="h-follow">Shown, not released.</h2>
+      <p>Arqab is made for one person. There is nothing to install here. If that ever changes, the repository says so first.</p>
+      <p class="cta"><a class="btn" href="../film/arqab-film-1920x1080.mp4" data-film>Watch the film</a><a class="quiet" href="https://github.com/zyadhajaji/arqab-showcase">Star and watch the repository</a></p>
+    </div>
+  </section>
+</main>
+<footer><p>Arqab. The studio on this page, with its names and numbers, is invented.</p><p><button class="move" type="button" data-move>Turn motion off</button><a href="#main">Back to the top</a></p></footer>
+<dialog class="cinema" aria-label="The film"><video controls muted playsinline preload="none" poster="../film/poster.webp"></video><form method="dialog"><button class="quiet">Close</button></form></dialog>
+<script type="module" src="lib/site.js"></script>
+</body>
+</html>
